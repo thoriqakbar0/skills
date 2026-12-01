@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a cargo-gc skill for Rust builds, tests, and build artifact collection. Thanks .
+
 - Added the TigerStyle skill and made it the default for coding in the agent instructions. Thanks @thoriqakbar0.
 
 - Removed the standalone prompt collection and its installation instructions. Thanks @thoriqakbar0.
