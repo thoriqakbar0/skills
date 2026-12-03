@@ -46,6 +46,8 @@ $coding-standards review this TypeScript change and fix the verified defects
 | [`comms`](./comms/) | write agent updates and draft messages suited to the reader |
 | [`copywrite`](./copywrite/) | MECLABS-based conversion copy, audits, and test hypotheses |
 | [`distilled-sdk`](./distilled-sdk/) | generate and maintain typed Effect SDKs from API specifications |
+| [`harden`](./harden/) | stabilize Alchemy provider integration suites and verify resource cleanup |
+
 | [`effect-ts`](./effect-ts/) | set up a repository to use Effect TypeScript |
 | [`hook`](./hook/) | rework prose around its strongest opening, sustain attention, and deliver the payoff |
 | [`open-sourcing`](#open-sourcing) | public-release preparation, licensing, secrets hygiene, CI, and packaging |
