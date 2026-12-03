@@ -3,7 +3,6 @@
 ## Unreleased
 - Added the upstream `harden` skill for stabilizing Alchemy provider integration suites. Thanks @alchemy-run.
 
-
 - Added the upstream `distilled-sdk` skill for generating and maintaining typed SDKs. Thanks @alchemy-run.
 
 - Added a cargo-gc skill for Rust builds, tests, and build artifact collection. Thanks @thoriqakbar0.
