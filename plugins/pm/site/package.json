@@ -1,0 +1,29 @@
+{
+  "name": "pm-skills-docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Astro Starlight documentation site for pm-skills",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "gen": "node ../scripts/gen-site.mjs",
+    "build": "node ../scripts/gen-site.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/starlight": "~0.43.2",
+    "astro": "^7.4.13",
+    "astro-mermaid": "~2.2.1",
+    "sharp": "^0.35.5"
+  },
+  "overrides": {
+    "mermaid": "^12.4.1",
+    "devalue": "^5.9.4"
+  }
+}

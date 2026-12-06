@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Added the `pm` Codex plugin with a workflow router and dedicated OKR writing and grading skills. Thanks @product-on-purpose.
+
 - Added the upstream `harden` skill for stabilizing Alchemy provider integration suites. Thanks @alchemy-run.
 
 - Added the upstream `distilled-sdk` skill for generating and maintaining typed SDKs. Thanks @alchemy-run.

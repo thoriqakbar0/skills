@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/thoriqakbar0/skills)](https://skills.sh/thoriqakbar0/skills)
 
-ten reusable skills and one Codex plugin.
+Reusable skills and Codex plugins.
 
 use a skill for repeatable behavior across tasks. use a prompt for one focused workflow.
 
@@ -34,6 +34,19 @@ invoke an installed skill by name:
 ```text
 $coding-standards review this TypeScript change and fix the verified defects
 ```
+
+## install the PM plugin
+
+```sh
+codex plugin marketplace add thoriqakbar0/skills
+codex plugin add pm@thoriq-skills
+```
+
+Start a new Codex session and use `$pm:pm` to choose a workflow,
+`$pm:foundation-okr-writer` to draft OKRs, or `$pm:measure-okr-grader` to grade them.
+
+The PM plugin bundles [Product on Purpose PM Skills v2.35.1](https://github.com/product-on-purpose/pm-skills/tree/ff3ee7041b8abc0dcce7a2bb2dfc567a633748e5)
+with a local router and plugin namespace. See the [Apache 2.0 license](plugins/pm/LICENSE).
 
 ## choose a skill
 
