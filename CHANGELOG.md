@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Documented how Antigravity can delegate to Codex subagents in T3 Code. Thanks @thoriqakbar0.
+
 - Added the upstream `harden` skill for stabilizing Alchemy provider integration suites. Thanks @alchemy-run.
 
 - Added the upstream `distilled-sdk` skill for generating and maintaining typed SDKs. Thanks @alchemy-run.

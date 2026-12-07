@@ -81,6 +81,7 @@ Prefer depth over breadth: make the task deeper, not bigger. Taste: simplest des
 
 ### Model routing
 
+- When an Antigravity session leads a T3 Code task, it may delegate to Codex Sol and Astra within the requested scope. Call `orchestrator_capabilities` first and use T3 `delegate_task` with `providerInstanceId: codex` and the exact catalog model ID. Use Sol for implementation and Astra for oracle consultation when explicitly requested. Automatic reviews still require an explicit request.
 - On Codex, role rows live in `/root/.codex/pstack-models.md`. On Claude Code, use `/root/.claude/pstack-models.md`. This file does not duplicate the sheet.
 - Default effort is low. Sol owns daily work and hard tasks; use medium only for harder implementation or judgment. Do not raise effort above medium, and do not use Astra, without an explicit user request. Difficulty alone never routes work to Astra.
 - Automatic and adversarial reviews are disabled. Run `interrogate`, `thermos`, `no-comments`, review agents, or review panels only when the user explicitly requests that review. Continue normal self-review and tests.
