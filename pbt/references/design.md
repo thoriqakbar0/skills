@@ -1,6 +1,6 @@
 # Property and generator design
 
-Use this reference after the test argument is approved.
+Use this reference once the expected behavior is clear.
 
 Use [techniques/directions.md](../techniques/directions.md) when defining the oracle and [techniques/generators.md](../techniques/generators.md) when choosing the input domain.
 

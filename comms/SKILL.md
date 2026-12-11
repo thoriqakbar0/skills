@@ -1,6 +1,6 @@
 ---
 name: comms
-description: Use when communicating with the user or writing messages in agent transcripts.
+description: Use when a structured update, decision, handoff, or feedback message would help the reader.
 ---
 
 Lead with the answer, result, or blocker. Use plain English and keep the details the reader needs to understand, verify, or act. Explain unfamiliar ideas one step at a time. In updates, say what changed. In final replies, say what you verified and what remains open.

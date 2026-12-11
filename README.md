@@ -137,7 +137,7 @@ use it to design, implement, clean, migrate, refactor, or debug generated tests.
 it guides Codex to:
 
 - research risky behavior before proposing a property.
-- show the test argument and wait for approval before editing.
+- define the test argument and ask only about unresolved differences in expected behavior.
 - route Python to Hypothesis, supported languages to Hegel, browsers to Bombadil, and system faults to Antithesis.
 - generate structured inputs that reach distinct states.
 - prove each claimed defect with a regression or disposable mutation.

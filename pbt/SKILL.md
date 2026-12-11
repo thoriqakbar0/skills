@@ -47,9 +47,9 @@ Treat external bug reports as leads. Validate a defect using code, logs, a repro
 
 Use the installed `antithesis-research` skill for whole-system research. Use the bounded local scan for ordinary code.
 
-## Stop at the test argument
+## Define the test argument
 
-Before editing tests or production code, present a test argument for approval. Include:
+Before editing, identify how the test will detect a defect. Cover the following points:
 
 - the risky behavior and its evidence;
 - each plausible defect;
@@ -63,9 +63,9 @@ Before editing tests or production code, present a test argument for approval. I
 
 An independent checker may be a trusted implementation, model, invariant, or relation. It must not repeat production logic.
 
-Stop and ask when the contract has competing interpretations. Show the smallest discriminating example.
+Proceed within the requested scope when the contract is clear. If competing interpretations change the expected result and the evidence cannot resolve them, ask using the smallest example that distinguishes them. Continue independent checks.
 
-## Implement the approved argument
+## Implement the property
 
 Read [references/design.md](references/design.md) before writing new properties.
 

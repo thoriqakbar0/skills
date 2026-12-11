@@ -36,7 +36,7 @@ Make small behavior-preserving changes when they expose a stronger property:
 - separate structured data from rendering;
 - isolate a state transition from transport code.
 
-Proceed when the change preserves public behavior and stays within the approved argument.
+Proceed when the change preserves public behavior and stays within the requested scope.
 
 Pause before a public API change, broad restructuring, data migration, or new framework.
 

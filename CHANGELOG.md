@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Removed routine approval pauses from property testing and disagreement handling. Made communication and UI guidance conditional and clarified how to verify changes.
 - Documented how Antigravity can delegate to Codex subagents in T3 Code. Thanks @thoriqakbar0.
 
 - Added the upstream `harden` skill for stabilizing Alchemy provider integration suites. Thanks @alchemy-run.
@@ -9,7 +10,7 @@
 
 - Added a cargo-gc skill for Rust builds, tests, and build artifact collection. Thanks @thoriqakbar0.
 
-- Added the TigerStyle skill and made it the default for coding in the agent instructions. Thanks @thoriqakbar0.
+- Added the TigerStyle skill for projects that use it. Thanks @thoriqakbar0.
 
 - Removed the standalone prompt collection and its installation instructions. Thanks @thoriqakbar0.
 
