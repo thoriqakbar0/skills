@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Removed `copywrite` and `unslop` from the skill collection and dropped the bundled `unslop` skill from Poteto Mode.
 - Removed routine approval pauses from property testing and disagreement handling. Made communication and UI guidance conditional and clarified how to verify changes.
 - Documented how Antigravity can delegate to Codex subagents in T3 Code. Thanks @thoriqakbar0.
 

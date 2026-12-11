@@ -44,7 +44,6 @@ $coding-standards review this TypeScript change and fix the verified defects
 | [`cheap-ui-audit`](./cheap-ui-audit/) | prioritized CSS and Tailwind fixes for visual polish and edge-case states |
 | [`coding-standards`](#coding-standards) | TypeScript design, implementation, review, and tests |
 | [`comms`](./comms/) | write agent updates and draft messages suited to the reader |
-| [`copywrite`](./copywrite/) | MECLABS-based conversion copy, audits, and test hypotheses |
 | [`distilled-sdk`](./distilled-sdk/) | generate and maintain typed Effect SDKs from API specifications |
 | [`harden`](./harden/) | stabilize Alchemy provider integration suites and verify resource cleanup |
 | [`effect-ts`](./effect-ts/) | set up a repository to use Effect TypeScript |
@@ -55,7 +54,6 @@ $coding-standards review this TypeScript change and fix the verified defects
 | [`self-improve`](#self-improve) | improvements supported by evidence from previous Codex sessions |
 | [`technical-documentation`](#technical-documentation) | documentation that people and agents can use without hidden context |
 | [`tigerstyle`](./tigerstyle/) | bounded, predictable code guided by TigerBeetle’s TigerStyle |
-| [`unslop`](#unslop) | remove AI writing patterns while preserving meaning and voice |
 | [`visual-pr`](#visual-pr) | concise pull request descriptions with visual outlines for reviewers |
 | [`write-discoverable-code`](#write-discoverable-code) | code names and messages that plain-text search can find |
 
@@ -188,16 +186,6 @@ this skill uses the `AGPL-3.0-only` license. see its [`SKILL.md`](./technical-do
 
 invoke it with `$technical-documentation`.
 
-## unslop
-
-[`unslop`](./unslop/) removes common AI writing patterns without flattening the writer's voice.
-
-use it for conversational output, documentation, articles, product copy, and other prose. it cuts puffery, vague claims, filler, repetitive structures, and awkward punctuation while preserving meaning and intended tone.
-
-source: [pstack by Lauren Tan](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop), published under the MIT license.
-
-invoke it with `$unslop`.
-
 ## visual-pr
 
 [`visual-pr`](./visual-pr/) creates or updates a pull request with a concise visual outline that helps reviewers understand why the change exists and how it is shaped.
@@ -281,7 +269,6 @@ treat this file as personal configuration. review and merge its rules with your 
 ├── pbt/                      property-based testing skill
 ├── self-improve/             session review skill and script
 ├── technical-documentation/  documentation skill and references
-├── unslop/                   prose editing skill
 └── write-discoverable-code/  code discoverability skill
 ```
 
