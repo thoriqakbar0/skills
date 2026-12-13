@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/thoriqakbar0/skills)](https://skills.sh/thoriqakbar0/skills)
 
-ten reusable skills and one Codex plugin.
+Reusable skills and one Codex plugin.
 
 use a skill for repeatable behavior across tasks. use a prompt for one focused workflow.
 
@@ -34,6 +34,18 @@ invoke an installed skill by name:
 ```text
 $coding-standards review this TypeScript change and fix the verified defects
 ```
+
+## Interfaces skills
+
+This collection includes the 17 public skills from [Jakub Krehel’s Interfaces catalog](https://interfaces.dev/magazine/skills), pinned to [f8457b0](https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2/skills). Each directory includes the upstream MIT license. The two reader-only design system skills are excluded.
+
+Start with `better-interface` for a screen or flow and `interface-review` for a diff. Install the seven specialists alongside them so both reviews can follow their references.
+
+```sh
+npx skills add thoriqakbar0/skills --global --agent codex --skill better-interface interface-review better-accessibility better-colors better-layout better-motion better-typography better-ui better-writing
+```
+
+For implementation and testing, use `build-design`, `state-machine`, `variant`, `break`, `explain-interface` and `viewport-audit`. The collection also includes `afk` and `upskill` for project work and skill creation.
 
 ## choose a skill
 
