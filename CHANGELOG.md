@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added `hillclimb` to track experiments, check proxy scores against real measurements and keep verified improvements. Thanks @thoriqakbar0.
 - Added the 17 public [Interfaces skills](https://github.com/jakubkrehel/skills) by Jakub Krehel, including writing and viewport audits.
 - Removed `copywrite` and `unslop` from the skill collection and dropped the bundled `unslop` skill from Poteto Mode.
 - Removed routine approval pauses from property testing and disagreement handling. Made communication and UI guidance conditional and clarified how to verify changes.

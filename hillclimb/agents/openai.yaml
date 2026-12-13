@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hillclimb"
+  short_description: "Improve a measurable outcome through verified experiments"
+  default_prompt: "Use $hillclimb to improve this outcome within a fixed budget and verify the best result."

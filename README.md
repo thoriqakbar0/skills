@@ -58,6 +58,7 @@ For implementation and testing, use `build-design`, `state-machine`, `variant`, 
 | [`comms`](./comms/) | write agent updates and draft messages suited to the reader |
 | [`distilled-sdk`](./distilled-sdk/) | generate and maintain typed Effect SDKs from API specifications |
 | [`harden`](./harden/) | stabilize Alchemy provider integration suites and verify resource cleanup |
+| [`hillclimb`](./hillclimb/SKILL.md) | improve a measurable outcome through repeated experiments within a fixed budget |
 | [`effect-ts`](./effect-ts/) | set up a repository to use Effect TypeScript |
 | [`hook`](./hook/) | rework prose around its strongest opening, sustain attention, and deliver the payoff |
 | [`open-sourcing`](#open-sourcing) | public-release preparation, licensing, secrets hygiene, CI, and packaging |
@@ -276,6 +277,7 @@ treat this file as personal configuration. review and merge its rules with your 
 ├── AGENTS.md                 shared agent instructions
 ├── README.md                 repository guide
 ├── coding-standards/         TypeScript engineering skill
+├── hillclimb/                optimization workflow and experiment ledger
 ├── open-sourcing/            public-release readiness skill and references
 ├── orchestrate/              multi-agent coordination skill
 ├── pbt/                      property-based testing skill
