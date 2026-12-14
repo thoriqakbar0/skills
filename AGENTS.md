@@ -1,6 +1,6 @@
 # Agent instructions
 
-Hard rules for all work on this machine. Skills own tool workflows; this file does not repeat them. For coding work, read `~/.agents/skills/poteto-mode/SKILL.md` and go to the applicable playbook.
+Hard rules for all work on this machine. Skills own tool workflows; this file does not repeat them. For coding work, read `plugins/pstack/skills/pstack/SKILL.md` and go to the applicable playbook.
 
 ## Intent and teamwork
 

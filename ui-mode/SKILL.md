@@ -5,7 +5,7 @@ description: Select relevant guidance and verify rendered behavior when building
 
 # UI mode
 
-Use poteto for execution discipline and this skill for UI skill selection and rendered verification. Read [poteto-mode](../poteto-mode/SKILL.md) if it is not already active. Do not restart its workflow or recursively invoke this router when poteto routes here.
+Use pstack for execution discipline and this skill for UI skill selection and rendered verification. Read [pstack](../plugins/pstack/skills/pstack/SKILL.md) if it is not already active. Do not restart its workflow or recursively invoke this router when pstack routes here.
 
 ## Establish the scope
 

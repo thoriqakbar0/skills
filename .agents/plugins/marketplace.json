@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "poteto-mode",
+      "name": "pstack",
       "source": {
         "source": "local",
-        "path": "./plugins/poteto-mode"
+        "path": "./plugins/pstack"
       },
       "policy": {
         "installation": "AVAILABLE",

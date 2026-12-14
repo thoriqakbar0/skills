@@ -1,9 +1,10 @@
 # Changelog
 
 ## Unreleased
+- Renamed the Codex plugin and its main skill to `pstack`. Install `pstack@thoriq-skills` and invoke `$pstack`.
 - Added `hillclimb` to track experiments, check proxy scores against real measurements and keep verified improvements. Thanks @thoriqakbar0.
 - Added the 17 public [Interfaces skills](https://github.com/jakubkrehel/skills) by Jakub Krehel, including writing and viewport audits.
-- Removed `copywrite` and `unslop` from the skill collection and dropped the bundled `unslop` skill from Poteto Mode.
+- Removed `copywrite` and `unslop` from the skill collection and dropped the bundled `unslop` skill from pstack.
 - Removed routine approval pauses from property testing and disagreement handling. Made communication and UI guidance conditional and clarified how to verify changes.
 - Documented how Antigravity can delegate to Codex subagents in T3 Code. Thanks @thoriqakbar0.
 
@@ -41,4 +42,4 @@
 
 - Added the `behavior` skill for writing and verifying feature-by-feature product specifications.
 
-- Updated the Poteto Mode Codex plugin to Cursor pstack 0.15.46 using the pstack-claude 0.9.146 port.
+- Updated the pstack Codex plugin to Cursor pstack 0.15.46 using the pstack-claude 0.9.146 port.

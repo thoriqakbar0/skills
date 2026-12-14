@@ -211,16 +211,16 @@ source: [HumanLayer's `visual-pr` skill](https://github.com/humanlayer/skills/tr
 
 ## Codex plugin
 
-The [`poteto-mode` plugin](./plugins/poteto-mode) packages Cursor pstack 0.15.46 through the pstack-claude Codex port at 0.9.146.
+The [`pstack` plugin](./plugins/pstack) packages Cursor pstack 0.15.46 through the pstack-claude Codex port at 0.9.146.
 
 Add this repository as a Codex marketplace:
 
 ```sh
 codex plugin marketplace add thoriqakbar0/skills
-codex plugin add poteto-mode@thoriq-skills
+codex plugin add pstack@thoriq-skills
 ```
 
-Start a new task after installation, then invoke `$poteto-mode`. Run `$setup-pstack` once to write the recommended Codex model and runtime policy.
+Start a new task after installation, then invoke `$pstack`. Run `$setup-pstack` once to write the recommended Codex model and runtime policy.
 
 ## write-discoverable-code
 
