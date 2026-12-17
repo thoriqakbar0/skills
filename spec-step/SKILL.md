@@ -34,6 +34,12 @@ the same task and assume the coding agent has no chat history. Can it find
 the contract, infer correct usage, recover from a diagnostic and verify the
 change? Cite the types, examples or checks that help. Flag any hidden steps.
 
+For developer tools and APIs, include **convention over configuration**.
+Show what each option derives from existing declarations, what the developer
+must specify and how to inspect or override a default. Check one exception.
+Favor predictable defaults that remove repeated setup. Keep permissions,
+external effects and ambiguous business choices explicit.
+
 | Situation | Check before proceeding |
 | --- | --- |
 | Priorities are clear | State the criteria and continue in the same reply. |
