@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added agent experience to `spec-step` comparisons for APIs and developer tools.
 - Updated `spec-step` to establish criteria before comparing choices.
 - Added `spec-step` for interactive specs, roadmaps and AEL decisions. Thanks @thoriqakbar0.
 - Added `pr-screen` to rank multimodal bug-fix tasks and compare solver trials with and without media. Thanks @thoriqakbar0.

@@ -29,6 +29,11 @@ Start with the decision ID, one question and a real scenario. Read the user's
 priorities and locked constraints first. State the must-haves and the main
 tradeoff in plain language. Reuse agreed criteria across related decisions.
 
+For developer tools and APIs, include **agent experience**. Give each option
+the same task and assume the coding agent has no chat history. Can it find
+the contract, infer correct usage, recover from a diagnostic and verify the
+change? Cite the types, examples or checks that help. Flag any hidden steps.
+
 | Situation | Check before proceeding |
 | --- | --- |
 | Priorities are clear | State the criteria and continue in the same reply. |
