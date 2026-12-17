@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added `pr-screen` to rank multimodal bug-fix tasks and compare solver trials with and without media. Thanks @thoriqakbar0.
 - Renamed the Codex plugin and its main skill to `pstack`. Install `pstack@thoriq-skills` and invoke `$pstack`.
 - Added `hillclimb` to track experiments, check proxy scores against real measurements and keep verified improvements. Thanks @thoriqakbar0.
 - Added the 17 public [Interfaces skills](https://github.com/jakubkrehel/skills) by Jakub Krehel, including writing and viewport audits.
