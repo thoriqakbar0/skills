@@ -23,23 +23,41 @@ check that would prove it. Use open, proposed, locked, reopened or deferred.
 Track implementation evidence separately. Include testing and migration where
 the design changes behavior or stored data.
 
+## Set criteria before options
+
+Start with the decision ID, one question and a real scenario. Read the user's
+priorities and locked constraints first. State the must-haves and the main
+tradeoff in plain language. Reuse agreed criteria across related decisions.
+
+| Situation | Check before proceeding |
+| --- | --- |
+| Priorities are clear | State the criteria and continue in the same reply. |
+| A missing priority could change the winner | Ask one question and wait. |
+| The user asks to set criteria first | Agree on criteria before proposing. |
+| Criteria change | Reassess every option against the revised criteria. |
+
+Ask about a concrete outcome. For example, "Must a retry return the original
+result even if the record has changed?" Skip questions answered by the spec.
+
 ## Discuss one decision
 
-1. Show the current ID and the single question that matters to the developer.
-   Reuse one real scenario throughout the options.
-2. Give two or three genuinely different choices with stable letters. Show the
-   smallest call site or concrete outcome for each. Compare the same failure
-   case, cost and constraints. Verify uncertain platform claims. Mark sketches.
-3. Recommend one and say what would change the recommendation. Ask for one
-   choice and stop. Keep the full roadmap out of routine replies.
+1. Give two or three genuinely different choices with stable letters. Use
+   the same scenario and show the smallest call site or outcome for each.
+2. Check every choice against the same criteria. Show a short comparison.
+   Mark unmet requirements and unknowns. Verify uncertain platform claims.
+   Separate native behavior from proposed SDK conveniences.
+3. Recommend only an option that meets the must-haves. Explain the deciding
+   tradeoff and what would change the choice. If none qualify, revise the
+   options or propose the smallest check that resolves the uncertainty.
+   Ask for one choice and stop. Keep the full roadmap out of routine replies.
 4. A letter selects only the current option. Combine compatible choices when
    asked. Apply explicit qualifications. Answer side questions without changing
    state. If the mapping is unclear, restate the choice before locking.
 
 ## Record and verify
 
-On acceptance, save the behavior in the spec, including the example, edge
-cases and a check with an expected outcome. Update the roadmap in place.
+On acceptance, record the deciding criterion, behavior, example, edge cases
+and a check with an expected outcome. Update the roadmap in place.
 Keep tentative names, unchosen defaults and future steps open. Repeating a
 lock must update the same entry. When asked to reopen, mark the decision and
 affected dependents for review and preserve the history of the prior choice.
