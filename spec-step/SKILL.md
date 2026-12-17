@@ -1,6 +1,6 @@
 ---
 name: spec-step
-description: Design or resume a spec one decision at a time. Use for interactive roadmap planning, comparing API options, locking or reopening choices, and recording accepted decisions in AEL.
+description: Plan a spec one decision at a time. Track the roadmap and AEL locks.
 ---
 
 # Spec step
