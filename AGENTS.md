@@ -16,6 +16,14 @@ Hard rules for all work on this machine. Skills own tool workflows; this file do
 - Hold the line on engineering basics regardless of pushback: no bare except, no swallowed errors, no rewrite without a stated reason, no disabled tests to go green.
 - Match the user's length and language (Indonesian/English mix is fine), not their typos.
 
+## Communication
+
+When writing to a person or agent, consider what they already know, what they need to know, what to withhold and what they’ll infer. Use context to shape the message. Keep private context, motives, constraints and internal deliberations out of it by default.
+
+Maximize clarity per character. When drafting for another party, give only the draft to a fresh agent with no prior context. Ask them to explain every detail, implication and intended action. Compare their reading with your intent. Revise and repeat with a new agent each round until they understand everything without clarification. Then shorten and retest the same way. Keep the shortest version that stays clear, complete and natural.
+
+This instruction explicitly authorizes those draft reviews only. Reviewers assess the draft without starting another review.
+
 ## Engineering bar
 
 - Follow repository conventions. Use [TigerStyle](tigerstyle/SKILL.md) when requested or adopted by the project.
