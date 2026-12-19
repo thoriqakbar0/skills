@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added offline Anagram checks and a single rewrite for English replies flagged as AI. Thanks @thoriqakbar0.
 - Added `make-me-care` to review nonfiction openings. Thanks @thoriqakbar0.
 - Added guidance on audience, privacy and fresh-agent reviews for drafts intended for others.
 - Added convention over configuration to `spec-step` API comparisons.
