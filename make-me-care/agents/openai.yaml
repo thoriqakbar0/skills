@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Me Care"
+  short_description: "Find the reason to read and deliver on it"
+  default_prompt: "Use $make-me-care to find the buried lead in this draft and show me a stronger opening."

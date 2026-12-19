@@ -61,6 +61,7 @@ For implementation and testing, use `build-design`, `state-machine`, `variant`, 
 | [`hillclimb`](./hillclimb/SKILL.md) | improve a measurable outcome through repeated experiments within a fixed budget |
 | [`effect-ts`](./effect-ts/) | set up a repository to use Effect TypeScript |
 | [`hook`](./hook/) | rework prose around its strongest opening, sustain attention, and deliver the payoff |
+| [`make-me-care`](./make-me-care/SKILL.md) | find the buried lead in nonfiction |
 | [`open-sourcing`](#open-sourcing) | public-release preparation, licensing, secrets hygiene, CI, and packaging |
 | [`orchestrate`](#orchestrate) | substantial tasks with independent work for multiple agents |
 | [`pbt`](#pbt) | property-based testing that targets and proves plausible defects |
@@ -280,6 +281,7 @@ treat this file as personal configuration. review and merge its rules with your 
 ├── README.md                 repository guide
 ├── coding-standards/         TypeScript engineering skill
 ├── hillclimb/                optimization workflow and experiment ledger
+├── make-me-care/             nonfiction openings and editorial review
 ├── open-sourcing/            public-release readiness skill and references
 ├── orchestrate/              multi-agent coordination skill
 ├── pbt/                      property-based testing skill

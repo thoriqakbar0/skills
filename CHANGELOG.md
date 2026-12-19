@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added `make-me-care` to review nonfiction openings. Thanks @thoriqakbar0.
 - Added guidance on audience, privacy and fresh-agent reviews for drafts intended for others.
 - Added convention over configuration to `spec-step` API comparisons.
 - Added agent experience to `spec-step` comparisons for APIs and developer tools.
