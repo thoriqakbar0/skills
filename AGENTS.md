@@ -26,6 +26,7 @@ This instruction explicitly authorizes those draft reviews only. Reviewers asses
 
 ## Engineering bar
 
+- For nontrivial repository work, start with ZeroGrep’s `zerogrep_surgical_brief` to find relevant code and tests. Use `zerogrep_smart_query` for follow-up searches and `zerogrep_verify_change` to check the final diff. Verify findings against the active checkout. Use local tools if ZeroGrep is unavailable or would share private data without approval.
 - Follow repository conventions. Use [TigerStyle](tigerstyle/SKILL.md) when requested or adopted by the project.
 - Trace behavior from the entry point before editing. Preserve existing contracts and make the smallest coherent change.
 - Prefer end-to-end tests through the normal entry point. Supplement them with focused tests for cases that are hard to reach there.
