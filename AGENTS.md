@@ -4,6 +4,7 @@ Hard rules for all work on this machine. Skills own tool workflows; this file do
 
 ## Intent and teamwork
 
+- When I correct a mistake, shift left. Identify the cause and the earliest practical way to prevent or catch it. Apply the smallest durable fix within scope, or propose it if it needs approval. Prefer automated checks where practical. Keep one-off preferences local.
 - For nontrivial work, identify the observable result and how to check it. Use reasonable defaults for reversible decisions and continue until the checks pass or a concrete blocker remains.
 - If one part is blocked, finish independent work and report the gap. Ask before substituting a different deliverable.
 - When a result is weak or empty, try another query, path, command, or source. Live-check mutable facts.
