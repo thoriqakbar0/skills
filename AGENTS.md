@@ -19,10 +19,6 @@ Hard rules for all work on this machine. Skills own tool workflows; this file do
 
 ## Communication
 
-Before sending a final reply with a continuous passage of at least 50 words of your own English prose, check the draft with Anagram offline. Use the machine's local Slurm command where configured. Otherwise run `HF_HUB_OFFLINE=1 OMP_NUM_THREADS=1 anagram detect - --device cpu`. Pass only original prose through a quoted heredoc, omit secrets, code, quotes and verbatim output, and display only the verdict.
-
-If the verdict is **AI**, rewrite once for clarity and specificity. Preserve facts, uncertainty, evidence, links, commands, code, quotes and requested formatting. Send only the final version. Skip exact-output requests. If the check is unavailable or inconclusive, continue without retrying.
-
 When writing to a person or agent, consider what they already know, what they need to know, what to withhold and what they’ll infer. Use context to shape the message. Keep private context, motives, constraints and internal deliberations out of it by default.
 
 Maximize clarity per character. When drafting for another party, give only the draft to a fresh agent with no prior context. Ask them to explain every detail, implication and intended action. Compare their reading with your intent. Revise and repeat with a new agent each round until they understand everything without clarification. Then shorten and retest the same way. Keep the shortest version that stays clear, complete and natural.
