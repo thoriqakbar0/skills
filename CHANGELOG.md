@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Rewrote the shared `AGENTS.md` as shorter rules. pstack is now a guide only, with no model routing, and review agents run only on request.
 - Changed `technical-documentation` to treat `AGENTS.md` as the main instruction file unless a project already uses another.
 - Changed `distilled-sdk` and `harden` to commit locally and ask once before pushing or opening a pull request.
 - Changed `orchestrate` to delegate only large, independent pieces and work directly otherwise.

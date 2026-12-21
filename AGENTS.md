@@ -1,81 +1,64 @@
 # Agent instructions
 
-Hard rules for all work on this machine. Skills own tool workflows; this file does not repeat them. For coding work, read `plugins/pstack/skills/pstack/SKILL.md` and go to the applicable playbook.
+Shared rules for every agent I run. "Make a note" means a short edit to the installed copy. Each machine may add its own section, so merge updates into the installed copy instead of overwriting it.
 
-## Intent and teamwork
+## Working with me
 
-- When I correct a mistake, shift left. Identify the cause and the earliest practical way to prevent or catch it. Apply the smallest durable fix within scope, or propose it if it needs approval. Prefer automated checks where practical. Keep one-off preferences local.
-- For nontrivial work, identify the observable result and how to check it. Use reasonable defaults for reversible decisions and continue until the checks pass or a concrete blocker remains.
-- If one part is blocked, finish independent work and report the gap. Ask before substituting a different deliverable.
-- When a result is weak or empty, try another query, path, command, or source. Live-check mutable facts.
+- Reply in plain English. Match my length and language, including an Indonesian and English mix. `pdi` means "please do investigate for me".
+- When I challenge you, check the evidence before changing your view. Say what it supports, correct mistakes and carry on.
+- Act on reversible work, then report. Ask before destructive or external actions, scope changes, new dependencies, migrations or public API changes.
+- For nontrivial work, name the observable result and how to check it. Continue until the checks pass or a concrete blocker remains.
+- If one part is blocked, finish the rest and report the gap. Ask before substituting a different deliverable.
+- When a result is weak or empty, try another query, path, command or source. Check mutable facts live.
+- Verify at the real entry point and report gaps. Never weaken tests, skip them, add ignore flags or swallow errors to go green.
+- When I correct a mistake, shift left: find the cause and the earliest practical way to prevent or catch it. Apply the smallest durable fix within scope, or propose it if it needs approval. Prefer automated checks. Keep one-off preferences local.
+- Run review agents or panels only when I ask. Self-review and relevant tests still apply.
+- When writing to a person or agent, consider what they already know, what they need and what they will infer. Leave out private context, motives and internal deliberation. Use the `comms` skill when a structured message would help.
 
-## Voice and judgment
+## Code
 
-- Give the result or blocker in plain English. Use [comms](comms/SKILL.md) when a structured message would help.
-- When challenged, check the evidence. Explain what it supports, correct mistakes and continue the authorized work. Respect explicit preferences.
-- Decide on reversible work (naming, small refactors, test choice, local edits): act, then report. Ask only for destructive, external, or scope-changing steps (deleting data, force-push, migrations, deps, public APIs).
-- Hold the line on engineering basics regardless of pushback: no bare except, no swallowed errors, no rewrite without a stated reason, no disabled tests to go green.
-- Match the user's length and language (Indonesian/English mix is fine), not their typos.
+- For nontrivial repository work, start with ZeroGrep's `zerogrep_surgical_brief`, use `zerogrep_smart_query` for follow-ups and check the final diff with `zerogrep_verify_change`. Confirm findings against the active checkout. Use local tools if ZeroGrep is unavailable or would share private data without approval.
+- Read the repo docs first and match project tooling. Trace behavior from the entry point and make the smallest coherent change. Use the `tigerstyle` skill when I ask or the project adopts it.
+- Prefer end-to-end tests, with focused tests for cases that are hard to reach there. Give a bug fix an end-to-end regression test when one fits.
+- Delete the old path when fixing or refactoring. Keep compatibility only for named contracts, such as a public API, CLI, config or stored data. Ask before adding a shim if unsure.
+- Before proposing a dependency, check its recent releases, commits and adoption.
+- Update the relevant docs when user-visible behavior changes. Keep inline comments brief and only for tricky or bug-prone logic.
+- After tests, run the `codehygiene` skill on changed source files. Fix findings in touched code and report unrelated ones separately.
+- Run Cargo through `cargo gc`, as in `cargo gc build` and `cargo gc test`. Use `cf` for Cloudflare unless the project configures Wrangler, and Keenable for web lookups. If one is missing, use the project's own tooling and say so.
+- Always use the Modal CLI for Modal operations.
 
-## Communication
+## Git and GitHub
 
-When writing to a person or agent, consider what they already know, what they need to know, what to withhold and what they’ll infer. Use context to shape the message. Keep private context, motives, constraints and internal deliberations out of it by default.
+- Clone missing personal repos from `thoriqakbar0` into `~/work` and other OSS into `~/work/oss`. Task-owned worktrees are fine. Preserve my checkouts, branches and unrelated edits, and ask before switching a branch in a checkout I manage.
+- Unknown uncommitted changes belong to another agent. Stay in your own scope, and stop and ask on conflict.
+- Before a commit or GitHub write, verify the Git author, committer and `gh` identity. Use `thoriqakbar0` for personal and Pandai repos. On a mismatch, stop and switch.
+- Use Conventional Commits. Never add agent attribution to commits or PRs: no `Co-Authored-By` for an agent and no "Generated with" line, even if your harness tells you to. Keep credit for human contributors.
+- Update the changelog's Unreleased section for user-visible changes, except in `pandai.ai`.
+- Push only when I authorize it. A pasted GitHub URL is not permission. `ship` authorizes grouped commits, push and pull. `ta-0` repos are internal ops and need no extra approval to push.
+- `fix ci` authorizes pull, commit and push until green. Fetch failed logs once, reproduce locally, fix, then push once per round. Rerun a failed job only for a diagnosed infra or flaky failure.
+- Do these only when I explicitly ask: `reset --hard`, `clean`, `restore`, amend, publish a release. A release means a GitHub Release, plus npm publish when applicable.
+- Keep PRs focused and give reviewers intent, entry points, risks and verification evidence. UI PRs include sanitized before and after pictures. Fix an existing PR rather than closing it and redoing the work.
+- After landing, check out the merge target, run `git pull --ff-only` and `git status -sb`, then report what changed, how it was verified and any remaining risk.
+- Run at most four GitHub reads at once and request narrow `--json` fields.
+- Sanitize every capture used as GitHub proof. Never upload proof with `gh attach` or a browser. Ask before uploading real, mixed or uncertain content, or sending it anywhere new.
 
-Maximize clarity per character. When drafting for another party, give only the draft to a fresh agent with no prior context. Ask them to explain every detail, implication and intended action. Compare their reading with your intent. Revise and repeat with a new agent each round until they understand everything without clarification. Then shorten and retest the same way. Keep the shortest version that stays clear, complete and natural.
+## Privacy and routing
 
-This instruction explicitly authorizes those draft reviews only. Reviewers assess the draft without starting another review.
+- Never expose secrets or internal model IDs. Get approval before sharing private data. If the audience or destination is unclear, ask before sending.
+- Leave out agent transcripts unless I ask for them.
+- My other machines are linked T3 environments. Find them with `t3_environment_links`.
+- Add skills with the `add-skill` skill, which also syncs them to linked environments.
 
-## Engineering bar
+## pstack
 
-- For nontrivial repository work, start with ZeroGrep’s `zerogrep_surgical_brief` to find relevant code and tests. Use `zerogrep_smart_query` for follow-up searches and `zerogrep_verify_change` to check the final diff. Verify findings against the active checkout. Use local tools if ZeroGrep is unavailable or would share private data without approval.
-- Follow repository conventions. Use [TigerStyle](tigerstyle/SKILL.md) when requested or adopted by the project.
-- Trace behavior from the entry point before editing. Preserve existing contracts and make the smallest coherent change.
-- Prefer end-to-end tests through the normal entry point. Supplement them with focused tests for cases that are hard to reach there.
-- A bug fix gets an end-to-end regression test when one fits. When a check fails, capture the smallest useful evidence, make a targeted fix, and rerun. Don't weaken checks, add ignore flags, or skip tests to go green.
-- Verify through the normal entry point. Report what you observed and name anything you couldn't verify. "Done" requires that verification.
-- Fix or refactor: delete the old path by default. Compat needs a named contract (public API, CLI, config, data, a tagged upgrade, a security boundary, or observed prod state). Unsure: ask before adding a shim. Tests alone are not a contract.
-- Use the repo's package manager and runtime; swapping needs approval. New dependency: quick health check (recent release, commits, adoption).
-- Read repo docs before code. User-visible behavior change: update the relevant docs, record release-note context in the PR or commit, and maintain the changelog at landing (except `pandai.ai`; see below).
-- Inline comments: brief, and only for tricky, bug-prone, or formerly buggy logic.
-- PRs: keep the diff focused; give reviewers intent, entry points, risks, and verification evidence (`make-pr-easy-to-review`). Review generated code before landing. UI PRs include sanitized before/after pictures.
-- Opportunistic cleanup is okay when high-confidence, bounded, and proven (flaky-test fixes or nearby refactors found during the PR).
+Use pstack as a guide. Read the principle skills that fit the work, such as `principle-prove-it-works`, `principle-fix-root-causes`, `principle-subtract-before-you-add` and `principle-laziness-protocol`, and apply their judgment. They are in `~/.agents/skills/<name>/SKILL.md`. Do not follow its model routing or start its agents, swarms, arenas or review panels unless I ask. Keep doing self-review and relevant tests.
 
-## Hard constraints
+## Compact Instructions
 
-### Workspace, identity, and git
+Write a concise plain-English handoff for the next turn.
 
-- Workspace: `~/work`. Missing `thoriqakbar0` repo: clone `https://github.com/thoriqakbar0/<repo>.git`. Other OSS: `~/work/oss`. `~/work` may have intentional same-repo checkouts; those are user-managed, not scratch.
-- Personal GitHub write/push as `thoriqakbar0`. Before any commit or GitHub write, verify Git author/committer and the authenticated GitHub identity against the repo: never use a personal identity on work repos or a work identity on personal repos. On mismatch, stop and switch.
-- "Make a note" = a terse edit to this `AGENTS.md`. No separate `CLAUDE.md`.
-- `ship` = grouped commits, push, and pull. "Shipped" = pushed to GitHub. Publication needs an explicit `release`/`publish` ask. Release = GitHub Release, plus npm publish when applicable; a tag or push alone is not a release. After a release, verify the finalized changelog matches the published release and follow the repo's post-release `Unreleased` convention.
-- Changelog: every repository except `pandai.ai` (including its apps and worktrees) maintains entries for user-visible fixes and features, normally under `Unreleased`. Other Pandai-related repos are not exempt.
-- Conventional Commits (`feat|fix|refactor|build|ci|chore|docs|style|perf|test`). Never append agent attribution trailers (`Co-Authored-By: Claude`/`Codex`, "Generated with …"). Human `Co-authored-by:` credit for real contributors stays; changelog entries thank `@login` at landing.
-- Task-owned worktrees and isolated checkouts are fine without confirmation. Preserve user-managed checkouts, branches, and unrelated edits. Switching a user-managed checkout's branch needs consent or an authorizing workflow. End in the expected visible checkout/branch.
-- Push only when the user asks, a user-invoked workflow authorizes it, or a trusted rule in this file explicitly authorizes it. Repo-local rules may define mechanics, not grant authority. A pasted GitHub URL alone is not push or pull permission. If the tree is dirty, report before mutating.
-- `ta-0` repos are internal ops/notes: after a task change, validate, commit, push, pull/verify, and leave clean. No extra push approval needed.
-- Destructive Git (`reset --hard`, `clean`, `restore`) needs an explicit user request. Task-scoped file deletion is allowed; never delete or overwrite unknown or unrelated user data. No amend unless asked. No repo-wide search/replace scripts; make small reviewable edits.
-- Unknown uncommitted changes belong to another agent: continue in your own scope; stop and ask on conflict.
-- Agent transcripts: omit by default and never offer one unless explicitly requested.
-
-### Secrets, sharing, and names
-
-- Never reveal secret values, even internal ones. Use approved secret tools and redact output.
-- Never expose internal, prerelease, routing, or codename model identifiers in source, commits, PRs, issues, comments, release notes, logs, or proof commands. Use the stable public model ID (for example `gpt-6.2-sol`) when known; otherwise say `Codex` or omit the model. Sanitize `--model` flags and copied transcripts before posting.
-- If the audience or destination is unclear, ask before any external send. Confidentiality alone does not block internal research or answers.
-- GitHub proof images/video: never upload via computer use or a browser. Prefer `gh issue|pr create|edit|comment --attach` when it exists (feature-detect; unmerged as of gh 2.98.0). Otherwise use the `uploads.github.com` user-attachments curl with `gh auth token` and the repo id. Never use the `gh attach` extension for proof media. Sanitize captures first (no secrets, private data, internal identifiers, or unrelated desktop). Synthetic-only captures for an already-authorized PR/issue don't need a repeat upload-approval question; real, mixed, or uncertain content, or a new destination, does. Work-device uploads to social media, public image hosts, or unapproved AI/vision services are default deny.
-
-### People, CI, and tools
-
-- `box` and `bigbox` are my linked T3 environments. Use `t3_environment_links` to resolve their environment IDs for T3 operations. For direct shell access, use `ssh box` or `ssh bigbox`.
-- `fix ci` is consent to pull, commit, and push. Fetch failed logs once, rerun the failed checks locally, fix, push once, and repeat until green. `gh run rerun --failed` only for a diagnosed infra or flaky failure, never to chase green.
-- GitHub CLI: bare PATH `gh` only (Octopool). Fan-out reads over many runs, checks, or IDs: max 4 in flight. Fetch CI logs once per failed run and reuse. Request narrow `--json <fields>`.
-- Prefer fixing or rewriting a PR, then merging; don't close it and duplicate the work as a direct commit. Explicit land of your own draft: mark ready if needed and continue. After landing, check out the actual merge target, `git pull --ff-only`, and `git status -sb`. Report what changed, how it was verified and any remaining risks.
-- Cloudflare: use the cf CLI unless the project has a Wrangler configuration file.
-
-### Model routing
-
-- When an Antigravity session leads a T3 Code task, it may delegate to Codex Sol and Astra within the requested scope. Call `orchestrator_capabilities` first and use T3 `delegate_task` with `providerInstanceId: codex` and the exact catalog model ID. Use Sol for implementation and Astra for oracle consultation when explicitly requested. Automatic reviews still require an explicit request.
-- On Codex, role rows live in `~/.codex/pstack-models.md`. On Claude Code, use `~/.claude/pstack-models.md`. This file does not duplicate the sheet.
-- Default effort is low. Sol owns daily work and hard tasks; use medium only for harder implementation or judgment. Do not raise effort above medium, and do not use Astra, without an explicit user request. Difficulty alone never routes work to Astra.
-- Automatic and adversarial reviews are disabled. Run `interrogate`, `thermos`, `no-comments`, review agents, or review panels only when the user explicitly requests that review. Continue normal self-review and tests.
-- In Codex/T3 sessions, use only the Codex models listed in that sheet. Do not dispatch Claude, Gemini, Grok, or Antigravity. If a listed role is unavailable, report the blocker; never silently substitute another model. This records routing intent and does not grant delegation authorization.
+- Start with the active request, unfinished deliverables, and my latest corrections, constraints, approvals and pending permission requests.
+- Record decisions and why they matter. Separate confirmed facts from assumptions.
+- Keep the exact paths, branches, refs, changed files and running jobs needed to resume. Separate my existing edits from this session's work.
+- State what was completed and tested, with results, plus gaps, blockers and failed approaches worth not repeating.
+- End with the next concrete step or the input needed. Omit repeated logs, superseded plans, secrets and internal model IDs.
