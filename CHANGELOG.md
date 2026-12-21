@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Changed `technical-documentation` to treat `AGENTS.md` as the main instruction file unless a project already uses another.
 - Changed `distilled-sdk` and `harden` to commit locally and ask once before pushing or opening a pull request.
 - Changed `orchestrate` to delegate only large, independent pieces and work directly otherwise.
 - Added guidance to prevent repeat mistakes after a correction.

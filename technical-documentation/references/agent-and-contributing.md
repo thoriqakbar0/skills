@@ -6,7 +6,7 @@ You must:
 1. Discover repo-level and nested instruction files with:
    `rg --files -g 'AGENTS.md' -g 'CONTRIBUTING.md' -g 'CLAUDE.md' -g 'AGENT.md' -g '.cursor/rules/*' -g '.cursorrules' -g '.agent/**' -g '.agents/**' -g '.pi/**' -g 'AGENTS.*.md'`
 2. Read the root and nearest-scope `AGENTS.md`/`CONTRIBUTING.md` pair before editing.
-3. If alias files exist, normalize to one canonical source (`AGENTS.md` preferred when present; otherwise nearest alias), plus compatibility pointers or explicit symlink notes.
+3. If alias files exist, normalize to one canonical source (the project's existing main file; otherwise `AGENTS.md`), plus compatibility pointers or explicit symlink notes.
 4. Document conflicting instructions and precedence decisions.
 
 ## GitHub + AGENTS baseline
@@ -30,9 +30,9 @@ Use these as default operating principles:
 Source: https://agents.md/
 Source: https://github.blog/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/
 
-1. Treat `AGENTS.md` as canonical when present.
-2. If `AGENTS.md` is absent, treat the nearest alias file as canonical.
-3. Keep compatibility surfaces explicit: `AGENTS.md`, `AGENT.md`, `.cursorrules`, `.cursor/rules/*`, `.agent/`, `.agents/`, `.pi/`.
+1. Treat `AGENTS.md` as canonical, unless the project already keeps its policy in a different main file (for example a full `CLAUDE.md` that `AGENTS.md` points to). Keep that project's arrangement and do not swap the files unless asked.
+2. If the project has no main file, create `AGENTS.md`. If only an alias file exists, treat it as canonical and offer `AGENTS.md` rather than moving the policy unasked.
+3. Keep compatibility surfaces explicit: `CLAUDE.md`, `AGENT.md`, `.cursorrules`, `.cursor/rules/*`, `.agent/`, `.agents/`, `.pi/`.
 4. If aliases are used, document how they map back to canonical policy (or symlink when supported).
 5. When repos use `.agents/` as canonical rule storage, keep `.cursor` as a compatibility symlink to `.agents` for Cursor rule auto-loading.
 6. Keep policy DRY: store one shared policy core and expose it via aliases/symlinks instead of duplicating rule text.
