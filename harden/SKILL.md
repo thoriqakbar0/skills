@@ -69,8 +69,10 @@ prepare-release invoked you). The user merges; you never do.
    for i in 1 2 3 4 5; do pnpm test:integration <files> --profile testing 2>&1 | grep -E "^✗ |^Tests:"; done
    ```
 
-5. **Type-check, commit and push** each fix as its own conventional commit
-   (`fix(cloudflare): …`, `test(cloudflare/queues): …`).
+5. **Type-check and commit** each fix locally as its own conventional commit
+   (`fix(cloudflare): …`, `test(cloudflare/queues): …`). Do not push, and keep
+   the loop going. Ask once, with the final report, before you push the
+   commits, unless the request already asked for the push.
 
 6. **Clean up leaks you've root-caused** with a scoped nuke once no suite is
    running, then start the next full run. Stop after two consecutive runs
@@ -151,5 +153,6 @@ Each of these looked like a flaky test and was fixed in the provider:
 
 Report each round briefly: the run table, then one line per failure with its
 cause, fix and verification. End with what is not fixed and why (outage,
-account blocker, residual flake with evidence). Put fixes in the PR you are
-on; report test results, not CI status.
+account blocker, residual flake with evidence), the unpushed commits and the
+request to push them. After the go-ahead, push them to the PR you are on.
+Report test results, not CI status.

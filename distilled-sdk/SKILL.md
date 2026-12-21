@@ -515,7 +515,8 @@ When credentials exist, run that program live and mention the result in the
 PR (`execVm` status 0, PTY `sessionInfo`, …). Delete anything the example
 created.
 
-The job is not done until step 10 has opened a GitHub PR. npm trusted
+The job is not done until step 10 has opened a GitHub PR, or the user has
+been asked and chose not to open one yet. npm trusted
 publishing (`npm-oidc-setup`) needs a logged-in `npm whoami`; skip it and
 say so in the PR when this environment is not.
 
@@ -532,8 +533,11 @@ results before formatting**, or every file looks changed.
 
 ## Step 10 — open the PR
 
-A new SDK is not finished in the working tree. Open a GitHub PR. Stage
-explicit paths (never `git add -A`), commit, push, `gh pr create`.
+A new SDK is not finished in the working tree. Stage explicit paths (never
+`git add -A`) and commit locally. Then show the user the branch, the PR title
+and body and the check results, and ask once before you push and open the
+GitHub PR. Skip the question only when the request already asked for the push
+or the PR.
 
 Title: `feat(<pkg>): add the <Name> SDK`.
 
@@ -551,6 +555,8 @@ Body, in order:
 4. `Checks: pnpm specs:check` green, `tsrs -b packages/<pkg> --noCheck false`
    green, `DISTILLED_SPECS_LOCAL=1 pnpm generate <pkg>` reproduces output,
    and the error-construction check from step 4 finds both classes.
+
+After the go-ahead:
 
 ```sh
 git push -u origin HEAD

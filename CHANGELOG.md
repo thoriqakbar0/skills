@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Changed `distilled-sdk` and `harden` to commit locally and ask once before pushing or opening a pull request.
 - Changed `orchestrate` to delegate only large, independent pieces and work directly otherwise.
 - Added guidance to prevent repeat mistakes after a correction.
 - Added `make-me-care` to review nonfiction openings. Thanks @thoriqakbar0.
