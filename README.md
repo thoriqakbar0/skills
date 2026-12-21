@@ -129,7 +129,7 @@ invoke it with `$open-sourcing`.
 
 [`orchestrate`](./orchestrate/) divides substantial work across agents while you keep control.
 
-use it when a task has independent research, implementation, or review work. skip it when one agent can complete the task directly.
+use it when a task splits into large, independent pieces of research or implementation. skip it when one agent can complete the task directly.
 
 it guides Codex to:
 

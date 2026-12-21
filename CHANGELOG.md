@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Changed `orchestrate` to delegate only large, independent pieces and work directly otherwise.
 - Added guidance to prevent repeat mistakes after a correction.
 - Added `make-me-care` to review nonfiction openings. Thanks @thoriqakbar0.
 - Added guidance on audience, privacy and fresh-agent reviews for drafts intended for others.
