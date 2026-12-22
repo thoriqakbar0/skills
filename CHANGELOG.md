@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added a rule to `comms` to keep answers to simple questions short.
 - Made the `comms` skill mandatory in the shared `AGENTS.md` for every message to a person or agent.
 - Rewrote the shared `AGENTS.md` as shorter rules. pstack is now a guide only, with no model routing, and review agents run only on request.
 - Changed `technical-documentation` to treat `AGENTS.md` as the main instruction file unless a project already uses another.
