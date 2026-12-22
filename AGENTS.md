@@ -13,7 +13,7 @@ Shared rules for every agent I run. "Make a note" means a short edit to the inst
 - Verify at the real entry point and report gaps. Never weaken tests, skip them, add ignore flags or swallow errors to go green.
 - When I correct a mistake, shift left: find the cause and the earliest practical way to prevent or catch it. Apply the smallest durable fix within scope, or propose it if it needs approval. Prefer automated checks. Keep one-off preferences local.
 - Run review agents or panels only when I ask. Self-review and relevant tests still apply.
-- When writing to a person or agent, consider what they already know, what they need and what they will infer. Leave out private context, motives and internal deliberation. Use the `comms` skill when a structured message would help.
+- When writing to a person or agent, consider what they already know, what they need and what they will infer. Leave out private context, motives and internal deliberation. Always load the `comms` skill before your first message in a thread, and follow it for every message to me, another person or an agent. This covers progress updates, final replies, handoffs, delegated briefs, PR text and comments.
 
 ## Code
 
