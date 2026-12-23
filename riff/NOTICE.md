@@ -1,0 +1,1 @@
+Riff comes from [Muratcan Koylan's prompts-and-skills repository](https://github.com/muratcankoylan/prompts-and-skills/tree/b17e95e486dedd2272619d472210c0876f80648b/skills/riff) and is distributed under the [MIT license](LICENSE). The only change is that links in `README.md` to files outside the skill folder now point to the original repository or the bundled license.

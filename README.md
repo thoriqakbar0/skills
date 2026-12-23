@@ -66,6 +66,7 @@ For implementation and testing, use `build-design`, `state-machine`, `variant`, 
 | [`orchestrate`](#orchestrate) | substantial tasks with independent work for multiple agents |
 | [`pbt`](#pbt) | property-based testing that targets and proves plausible defects |
 | [`pr-screen`](./pr-screen/SKILL.md) | rank bug-fix PRs by repair difficulty and test whether solvers need the media |
+| [`riff`](./riff/) | brainstorm original side projects by changing a small rough version together |
 | [`spec-step`](./spec-step/SKILL.md) | decide one spec question at a time and track choices in the roadmap and AEL |
 | [`self-improve`](#self-improve) | improvements supported by evidence from previous Codex sessions |
 | [`technical-documentation`](#technical-documentation) | documentation that people and agents can use without hidden context |
@@ -285,6 +286,7 @@ treat this file as personal configuration. review and merge its rules with your 
 ├── open-sourcing/            public-release readiness skill and references
 ├── orchestrate/              multi-agent coordination skill
 ├── pbt/                      property-based testing skill
+├── riff/                     side project brainstorming skill and vocabulary
 ├── self-improve/             session review skill and script
 ├── technical-documentation/  documentation skill and references
 └── write-discoverable-code/  code discoverability skill

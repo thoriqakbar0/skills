@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added the upstream `riff` skill for brainstorming original side projects. Thanks @muratcankoylan.
 - Added a rule to `comms` to keep answers to simple questions short.
 - Made the `comms` skill mandatory in the shared `AGENTS.md` for every message to a person or agent.
 - Rewrote the shared `AGENTS.md` as shorter rules. pstack is now a guide only, with no model routing, and review agents run only on request.
