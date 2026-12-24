@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added a line on beauty and simplicity in code to the shared `AGENTS.md`.
 - Added the upstream `riff` skill for brainstorming original side projects. Thanks @muratcankoylan.
 - Added a rule to `comms` to keep answers to simple questions short.
 - Made the `comms` skill mandatory in the shared `AGENTS.md` for every message to a person or agent.

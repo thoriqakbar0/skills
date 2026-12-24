@@ -17,6 +17,8 @@ Shared rules for every agent I run. "Make a note" means a short edit to the inst
 
 ## Code
 
+> Software is art. There is beauty and elegance in code. Simplicity is beauty.
+
 - For nontrivial repository work, start with ZeroGrep's `zerogrep_surgical_brief`, use `zerogrep_smart_query` for follow-ups and check the final diff with `zerogrep_verify_change`. Confirm findings against the active checkout. Use local tools if ZeroGrep is unavailable or would share private data without approval.
 - Read the repo docs first and match project tooling. Trace behavior from the entry point and make the smallest coherent change. Use the `tigerstyle` skill when I ask or the project adopts it.
 - Prefer end-to-end tests, with focused tests for cases that are hard to reach there. Give a bug fix an end-to-end regression test when one fits.
