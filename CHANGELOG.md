@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added Matt Pocock’s `writing-fragments`, `writing-beats`, `writing-shape`, and `writing-for-agents` skills.
 - Added a line on beauty and simplicity in code to the shared `AGENTS.md`.
 - Added the upstream `riff` skill for brainstorming original side projects. Thanks @muratcankoylan.
 - Added a rule to `comms` to keep answers to simple questions short.

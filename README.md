@@ -71,6 +71,10 @@ For implementation and testing, use `build-design`, `state-machine`, `variant`, 
 | [`self-improve`](#self-improve) | improvements supported by evidence from previous Codex sessions |
 | [`technical-documentation`](#technical-documentation) | documentation that people and agents can use without hidden context |
 | [`tigerstyle`](./tigerstyle/) | bounded, predictable code guided by TigerBeetle’s TigerStyle |
+| [`writing-fragments`](./writing-fragments/) | collect ideas and examples before outlining a piece |
+| [`writing-beats`](./writing-beats/) | arrange material in the order a reader needs it |
+| [`writing-shape`](./writing-shape/) | shape an article paragraph by paragraph |
+| [`writing-for-agents`](./writing-for-agents/) | write skills, instructions, and reference material for agents |
 | [`visual-pr`](#visual-pr) | concise pull request descriptions with visual outlines for reviewers |
 | [`write-discoverable-code`](#write-discoverable-code) | code names and messages that plain-text search can find |
 
