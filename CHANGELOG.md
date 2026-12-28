@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Restored the shared agent instructions for communication, coding, Git and privacy. They no longer require the Theory of Mind skill.
 - Added Matt Pocock’s `writing-fragments`, `writing-beats`, `writing-shape`, and `writing-for-agents` skills.
 - Added a line on beauty and simplicity in code to the shared `AGENTS.md`.
 - Added the upstream `riff` skill for brainstorming original side projects. Thanks @muratcankoylan.
